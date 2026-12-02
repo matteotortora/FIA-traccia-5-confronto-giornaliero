@@ -67,3 +67,6 @@ Risultato globale a terminale: **Stazione più frequentemente più calda: S01**.
 ## Estensione facoltativa
 
 Calcolare anche la differenza tra temperatura massima e minima per ciascuna giornata.
+
+
+## Componenti: DAVIDE ROSSI (`main.py`, branch `interface`), EMANUELE PANICO (`analysis.py`, branch `computation`).
